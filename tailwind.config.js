@@ -21,11 +21,13 @@ export default {
     		}
     	},
     	extend: {
-    		fontFamily: {
+    	fontFamily: {
     			sans: [
+    				'Inter',
     				'Figtree',
                     ...defaultTheme.fontFamily.sans
-                ]
+                ],
+    			heading: ['Outfit', 'Inter', ...defaultTheme.fontFamily.sans],
     		},
     		colors: {
     			border: 'hsl(var(--border))',
@@ -33,6 +35,27 @@ export default {
     			ring: 'hsl(var(--ring))',
     			background: 'hsl(var(--background))',
     			foreground: 'hsl(var(--foreground))',
+    			// EuroBangla Brand Colors
+    			navy: {
+    				DEFAULT: '#0D2B5E',
+    				light: '#1a3d7a',
+    				dark: '#091e42',
+    			},
+    			'brand-blue': {
+    				DEFAULT: '#1B4F9B',
+    				light: '#2563bf',
+    				dark: '#143d7a',
+    			},
+    			'eu-green': {
+    				DEFAULT: '#2D9E47',
+    				light: '#37bc55',
+    				dark: '#227836',
+    			},
+    			gold: {
+    				DEFAULT: '#F5A623',
+    				light: '#f7b84a',
+    				dark: '#d4891a',
+    			},
     			primary: {
     				DEFAULT: 'hsl(var(--primary))',
     				foreground: 'hsl(var(--primary-foreground))'

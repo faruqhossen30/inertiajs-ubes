@@ -1,6 +1,8 @@
 <?php
 
 use App\Http\Controllers\Backend\CategoryController;
+use App\Http\Controllers\Backend\InquiryController;
+use App\Http\Controllers\Backend\JobApplicationController;
 use App\Http\Controllers\Backend\PermissionController;
 use App\Http\Controllers\Backend\RoleController;
 use App\Http\Controllers\Backend\TenantController;
@@ -24,4 +26,12 @@ Route::middleware(['auth', 'verified'])->prefix('admin')->group(function () {
         ->only(['index', 'edit', 'update', 'destroy'])
         ->names('admin.permissions');
     Route::resource('categories', CategoryController::class)->names('admin.categories');
+
+    // Recruitment
+    Route::resource('job-applications', JobApplicationController::class)
+        ->only(['index', 'update', 'destroy'])
+        ->names('admin.job-applications');
+    Route::resource('inquiries', InquiryController::class)
+        ->only(['index', 'update', 'destroy'])
+        ->names('admin.inquiries');
 });

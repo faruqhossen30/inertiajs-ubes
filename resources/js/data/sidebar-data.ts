@@ -1,56 +1,23 @@
 import {
-  AudioWaveform,
-  BookOpen,
-  Bot,
-  Command,
-  Frame,
   GalleryVerticalEnd,
-  Map,
-  PieChart,
-  Settings2,
-  SquareTerminal,
+  Frame,
   User,
+  Shield,
+  Briefcase,
+  MessageSquare,
+  LayoutDashboard,
+  Tag,
 } from "lucide-react"
 
 export const data = {
   teams: [
     {
-      name: "Acme Inc",
+      name: "EuroBangla",
       logo: GalleryVerticalEnd,
-      plan: "Enterprise",
-    },
-    {
-      name: "Acme Corp.",
-      logo: AudioWaveform,
-      plan: "Startup",
-    },
-    {
-      name: "Evil Corp.",
-      logo: Command,
-      plan: "Free",
+      plan: "Employment Services",
     },
   ],
   navMain: [
-    {
-      title: "Playground",
-      url: "#",
-      icon: SquareTerminal,
-      isActive: false,
-      items: [
-        {
-          title: "History",
-          url: "#",
-        },
-        {
-          title: "Starred",
-          url: "#",
-        },
-        {
-          title: "Settings",
-          url: "#",
-        },
-      ],
-    },
     {
       title: "Admin",
       url: "#",
@@ -62,26 +29,42 @@ export const data = {
           url: route('admin.users.index'),
         },
         {
-          title: "Admins",
-          url: route('admin.admins.index'),
-        },
-        {
           title: "Roles",
           url: route('admin.roles.index'),
         },
+        {
+          title: "Permissions",
+          url: route('admin.permissions.index'),
+        },
       ],
-    }
+    },
+    {
+      title: "Recruitment",
+      url: "#",
+      icon: Briefcase,
+      isActive: false,
+      items: [
+        {
+          title: "Job Applications",
+          url: route('admin.job-applications.index'),
+        },
+        {
+          title: "Inquiries",
+          url: route('admin.inquiries.index'),
+        },
+      ],
+    },
   ],
   projects: [
     {
       name: "Dashboard",
       url: route('dashboard'),
-      icon: Frame,
+      icon: LayoutDashboard,
     },
     {
       name: "Categories",
       url: route('admin.categories.index'),
-      icon: Frame,
+      icon: Tag,
     },
     {
       name: "Settings",
